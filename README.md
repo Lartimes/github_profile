@@ -36,3 +36,7 @@
 ### 📌 Extra Bits  
 - Ideas： *Become Cleaner and More Logical.*  
 - Email：Lartimes2004@163.com
+
+
+![Lartimes's GitHub status](https://github-readme-stats.vercel.app/api?username=Lartimes)
+
